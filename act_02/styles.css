@@ -54,6 +54,8 @@ h1 {
     background: #f0f6ff;
     border-radius: 8px;
     padding: 16px;
+    box-shadow: 0 1px 5px rgba(57, 8, 114, 0.1);
+    border: solid 1px #130436;
 }
 
 .section-title {
